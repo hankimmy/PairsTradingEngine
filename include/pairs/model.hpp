@@ -1,11 +1,10 @@
 #pragma once
 #include <cstdint>
-#include <cstddef>
-#include "ohlcv/align_utils.hpp"   // aligned_uptr, aligned_alloc_array
+#include "ohlcv/align_utils.hpp"
 
 namespace pairs {
 
-using EpochMin = std::int64_t;
+using EpochMin = std::int32_t;
 
 struct Series {
     std::size_t n{0}, cap{0};
